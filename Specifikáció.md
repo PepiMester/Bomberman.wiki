@@ -1,0 +1,1 @@
+A projekt célja egy klasszikus Bomberman játék létrehozása. A játék valós idejű, egyidejűleg 2 személy játszhatja. sze 
