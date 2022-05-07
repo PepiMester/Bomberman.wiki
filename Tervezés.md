@@ -1,5 +1,4 @@
-![Class_Diagram](https://user-images.githubusercontent.com/100077002/165168029-ecceb882-c13b-4705-9d91-b6ac4f719d91.PNG)
-
+![Class_Diagram](https://user-images.githubusercontent.com/100077002/167258885-9452ad31-ce3c-4668-a723-ff0d73e4462b.PNG)
 
 A játék során a pályán megtalálható objektumokat a közös Element ősosztályból származtatjuk le. Az Element ősosztály azokat a tagváltozókat és metódusokat tartalmazza, amelyeknek minden leszármazott osztályba tartozó objektumnál van jelentősége. Az Element osztály tartalmaz egy currentSprite elnevezésű tagváltozót, ami BufferedImage típusú. A currentSprite változóban az adott pillanatban megjelenített sprite található. Az Element osztály további publikus tagváltozója a 2 elemű Position tömb, amely Integer értékeket tartalmaz. Ebben a tömbben kerül eltárolásra az objektum x és y koordinátája.
 
