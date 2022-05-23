@@ -1,0 +1,2 @@
+A játék elindítása után a főmenübe jutunk. A menüben az alábbi két opció közül választhatunk: "Új játék indítása" és "Csatlakozás". Amennyiben az "Új játék indítása" lehetőséget választjuk, úgy az eszközünk lesz a szerver a játék során. A "Csatlakozás" lehetőség kiválasztásával csatlakozhatunk a szerver oldali játékos eszközéhez az IP cím megadásával. Ha sikeres volt a csatlakozás, akkor kezdetét veheti a játék.
+
