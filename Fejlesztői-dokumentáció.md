@@ -1,0 +1,1 @@
+fejlesztői dokumentáció
