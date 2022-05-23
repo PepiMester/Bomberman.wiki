@@ -5,10 +5,15 @@ A karaktereket az alábbi gombokkal irányítani:
 * A : mozgás balra
 * S : mozgás mozgás lefelé
 * D : mozgás jobbra
-* SPACE : bomba lerakása
+* Space : bomba lerakása
 
 A bombák automatikusan felrobbannak miután leraktuk őket és a robbanás megsebzi a közelben lévő játékosokat. A robbanás azt a játékost is sebzi, aki a bombát lerakta. Bombával dobozokat is felrobbanthatunk, amikben véletlenszerű powerup-ok lehetnek. A játékban lévő powerup-ok listája:
 
+* Bomba robbanás hatótáv növelés
+* Mozgási sebesség növelés (max. kezdeti sebesség x3)
+* Egyidejűleg letehető bombák számának növelése (max. 3)
+* Egyidejűleg felrobbantható akadályok száma
+* Életerő növelés (max. 4)
 
-A játék célja, hogy felrobbantsuk a másik játékost. 
+Mindkét játékos 2 életerő ponttal kezd, a robbanások 1 életet vesznek le. A játék célja, hogy felrobbantsuk a másik játékost. 
 
