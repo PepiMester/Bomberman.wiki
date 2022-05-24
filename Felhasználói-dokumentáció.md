@@ -2,9 +2,9 @@ A játék elindítása után a főmenübe jutunk. A menüben az alábbi két opc
 
 A karaktereket az alábbi gombokkal lehet irányítani:
 * W : mozgás felfelé
-* A : mozgás balra
+* 🠐 : mozgás balra
 * S : mozgás mozgás lefelé
-* D : mozgás jobbra
+* 🠒 : mozgás jobbra
 * Space : bomba lerakása
 
 A bombák automatikusan felrobbannak miután leraktuk őket és a robbanás megsebzi a közelben lévő játékosokat. A robbanás azt a játékost is sebzi, aki a bombát lerakta. Bombával dobozokat is felrobbanthatunk, amikben véletlenszerű powerup-ok lehetnek. A játékban lévő powerup-ok listája:
