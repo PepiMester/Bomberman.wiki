@@ -1,10 +1,10 @@
 A játék elindítása után a főmenübe jutunk. A menüben az alábbi két opció közül választhatunk: "Új játék indítása" és "Csatlakozás". Amennyiben az "Új játék indítása" lehetőséget választjuk, úgy az eszközünk lesz a szerver a játék során. A "Csatlakozás" lehetőség kiválasztásával csatlakozhatunk a szerver oldali játékos eszközéhez az IP cím megadásával. Ha sikeres volt a csatlakozás, akkor kezdetét veheti a játék.
 
 A karaktereket az alábbi gombokkal lehet irányítani:
-* W : mozgás felfelé
-* 🠐 : mozgás balra
-* S : mozgás mozgás lefelé
-* 🠒 : mozgás jobbra
+* ⇧ : mozgás felfelé
+* ⇦ : mozgás balra
+* ⇩ : mozgás mozgás lefelé
+* ⇨ : mozgás jobbra
 * Space : bomba lerakása
 
 A bombák automatikusan felrobbannak miután leraktuk őket és a robbanás megsebzi a közelben lévő játékosokat. A robbanás azt a játékost is sebzi, aki a bombát lerakta. Bombával dobozokat is felrobbanthatunk, amikben véletlenszerű powerup-ok lehetnek. A játékban lévő powerup-ok listája:
