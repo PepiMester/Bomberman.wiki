@@ -2,4 +2,4 @@ A robbanás fejlesztése során hibás működést tapasztaltunk a játékossal 
 
 A hálózati kommunikáció megvalósításához szerver és kliens oldalt hoztunk létre. A szerver és a kliens közötti kommunikáció kétoldalú és Socket-ek segítségével lett megvalósítva. A szerver a játék elkezdéséhez először a kliens csatlakozására vár. Ezt követően a kliens megfelelő időközönként elküldi a szerver részére a játékos akcióját. A szerver elvégzi a számításokat és a pálya aktuális állapotát tartalmazó BufferedImage változót visszaküldi a kliensnek.
 
-A játék megjelenítéséhez egyetlen GameWindow objektumot használunk. Először a menüt rajzoljuk, ezt követően a választás alapján várakozunk a kliensre vagy a csatlakozás beviteli mezőjét jelenítjük meg. A játék kezdete után a repaint() metódussal megfelelő időközönként frissítjük a GameWindow tartalmát.
+A játék megjelenítéséhez egyetlen GameWindow objektumot használunk. Először a menüt rajzoljuk ki, ezt követően a választás alapján várakozunk a kliensre vagy a csatlakozás beviteli mezőjét jelenítjük meg. A játék kezdete után a repaint() metódussal megfelelő időközönként frissítjük a GameWindow tartalmát.
