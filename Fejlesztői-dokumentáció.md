@@ -18,7 +18,8 @@ A pálya különböző objektumokat tartalmaz, melyek viselkedése típusonként
 A robbanás fejlesztése során hibás működést tapasztaltunk a játékossal való interakció esetén. A játékos egyidejűleg több mezővel is érintkezhet. Ha a robbanás több olyan mezőre kiterjed amivel érintkezik a játékos, akkor a játékostól több életerőt vesz le a robbanás. A hiba megoldására minden Explosion objektumban külön-külön eltároltuk a hozzájuk tartozó robbanás középpont mező koordinátáit, a Player osztályban pedig felvettünk egy Explosion objektumokat tartalmazó ArrayList típusú változót. A listában eltároljuk, hogy milyen középpontú robbanások sebezték már meg a játékost. Amikor a játékossal érintkező robbanás objektumot találunk, akkor megvizsgáljuk a robbanás középpont alapján, hogy az adott robbanás megsebezte-e már a játékost.
 
 // TODO //
-objektumok közti kapcsolat<br/>
+objektumok közti kapcsolat: bomba - explosion<br/>
+player collision<br/>
 kód, implementációs szabványok (ún. kódolási szabályok, egyéni konvenciók), döntések;
 
 tesztesetek, azaz milyen (jellegzetes) bemeneti adatokra, milyen eredménnyel „válaszol” a program;
