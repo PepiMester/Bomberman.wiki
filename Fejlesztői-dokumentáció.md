@@ -1,6 +1,10 @@
+## Rendszerkövetelmények, fejlesztői környezet
+
 A program operációs rendszertől független, futtatásához java virtuális környezet szükséges. Nincsenek speciális erőforrásigényei a szoftvernek, ugyanakkor ha több számítógépen szeretnénk használni, ismernünk kell a másik eszköz IP címét.
 
 A fejlesztés java nyelven történt IntelliJ IDE fejlesztői környezet segítségével, a verziókövetéshez githubot használtunk. A fordításhoz 11-es verziójú java SDK-t alkalmaztunk. A grafikus felületet javax.swing osztály segítségével valósítottuk meg.
+
+## Struktúra
 
 A program főszála egy grafikus ablakot (Window class) hoz létre, mely tartalma kezdetben egy főmenü két gombbal. A velük történő interakió eseményvezértelt módon, az ActionListener interfész implementálásával történik. Az ablak kirajzolásához felüldefiniáltiuk a paint függényt, mely vagy a főmenüt, vagy a játék állásának megfelelő pályát rajzolja ki. A főszállal való kommunikáláshoz szemafort (CountDownLatch) használunk, hogy a kiválasztott játékmód szerint lehessen inicializálni a szervert vagy klienst, illetve a legenerálni a pályát.
 
@@ -18,7 +22,7 @@ kód, implementációs szabványok (ún. kódolási szabályok, egyéni konvenci
 
 tesztesetek, azaz milyen (jellegzetes) bemeneti adatokra, milyen eredménnyel „válaszol” a program;
 
-Fejlesztési lehetőségek;
+## Fejlesztési lehetőségek:
 * UDP protokoll használata a jelenlegi TCP socketek helyett
 * A bomba ne lehessen átjárható, mert így túl nehezen megnyerhető a játék (ez nem volt specifikálva)
 * Több, mint két játékos játszhassa
