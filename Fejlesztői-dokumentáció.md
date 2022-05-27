@@ -1,7 +1,7 @@
-a futási környezet leírása: számítógép, operációs rendszer, memóriaméret, (speciális) perifériaigény, grafikus kártya (felbontóképesség, színek száma …) stb.;
+A program operációs rendszertől független, futtatásához java virtuális környezet szükséges. Nincsenek speciális erőforrásigényei a szoftvernek, ugyanakkor ha több számítógépen szeretnénk használni, ismernünk kell a másik eszköz IP címét.
 
-A program operációs rendszertől független, futtatásához java virtuális környezet szükséges. Nincsenek speciális erőforrásigényei a szoftvernek, ugyanakkor ha több számítóépen szeretnénk használni, a hálózatba kapcsolásukhoz .
-
+A fejlesztés java nyelven történt IntelliJ IDE fejlesztői környezet segítségével, a verziókövetéshez githubot használtunk. A fordításhoz 11-es verziójú java SDK-t használtunk.
+ 
 fejlesztői környezet leírása: a választott programnyelv(ek), és verziószáma(i); eljáráskönyvtárak, unitok (azaz a szükséges „programdarabok” fájljai);
 
 az algoritmusok és az adatok (típusok, osztályok, programkonstansok) leírása, ezek kapcsolata. Döntések, más lehetőségek, érvek, magyarázatok;
