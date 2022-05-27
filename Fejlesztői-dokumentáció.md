@@ -18,7 +18,8 @@ kód, implementációs szabványok (ún. kódolási szabályok, egyéni konvenci
 
 tesztesetek, azaz milyen (jellegzetes) bemeneti adatokra, milyen eredménnyel „válaszol” a program;
 
-fejlesztési lehetőségek;
-udp
-bomba ne lehessen átjárható (nem volt specifikálva)
+Fejlesztési lehetőségek;
+* UDP protokoll használata a jelenlegi TCP socketek helyett
+* A bomba ne lehessen átjárható, mert így túl nehezen megnyerhető a játék (ez nem volt specifikálva)
+* Több, mint két játékos játszhassa
 // **** //
